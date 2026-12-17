@@ -435,6 +435,7 @@ input[type=range]::-moz-range-thumb{width:34px;height:34px;border:0;border-radiu
   .frise::before{left:6%}.piste i{margin-left:6%}
   .axe span.moins{display:none}
 }
+@media (max-width:359px){h1,.titre-page h1{font-size:2.5rem}}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
