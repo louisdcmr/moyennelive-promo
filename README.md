@@ -23,6 +23,10 @@ Pas de compilation ni de dépendance : HTML, une feuille de style, deux scripts.
 3. `index.html` : `softwareVersion` dans le bloc JSON-LD, la bande des versions et son titre, et la FAQ si besoin.
 4. Captures : mode démo uniquement, 1290 × 2796, à convertir en `assets/img/<nom>-440.webp` et `<nom>-800.webp`.
 
+## Changer le style ou les scripts
+
+Augmenter le numéro `?v=` de `site.css` et `site.js` dans chaque page : sans ça, les visiteurs gardent l'ancien fichier pendant une dizaine de minutes.
+
 ## Règles
 
 - Jamais de vraies données d'élève, seulement le mode démo (Camille, Hugo et Sophie sont fictifs).
