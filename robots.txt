@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moyenne-live.decraemer.org/sitemap.xml

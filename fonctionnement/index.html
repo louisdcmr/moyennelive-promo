@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src https://moyennelive.decraemer.org; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Comment MoyenneLive calcule ta moyenne</title>
+<meta name="description" content="Connexion, récupération des notes, calcul avec les coefficients, stockage sur le téléphone : le fonctionnement de MoyenneLive, étape par étape.">
+<link rel="canonical" href="https://moyenne-live.decraemer.org/fonctionnement/">
+<meta name="theme-color" content="#16171A">
+<meta name="apple-itunes-app" content="app-id=6846855578">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="MoyenneLive">
+<meta property="og:title" content="Comment MoyenneLive calcule ta moyenne">
+<meta property="og:description" content="Connexion, récupération des notes, calcul avec les coefficients, stockage sur le téléphone : le fonctionnement de MoyenneLive, étape par étape.">
+<meta property="og:url" content="https://moyenne-live.decraemer.org/fonctionnement/">
+<meta property="og:image" content="https://moyenne-live.decraemer.org/assets/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MoyenneLive : la note tombe, ta moyenne bouge.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/icone-32.png" sizes="32x32">
+<link rel="icon" href="/assets/img/icone-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/icone-180.png">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="module" src="/assets/js/site.js"></script>
+</head>
+<body>
+<a class="aller" href="#contenu">Aller au contenu</a>
+<header class="nav"><div class="cadre">
+<a class="marque" href="/"><img src="/assets/img/icone-180.png" width="32" height="32" alt="">MoyenneLive</a>
+<nav class="liens" id="liens" aria-label="Pages"><a href="/fonctions/">Fonctions</a><a href="/fonctionnement/" aria-current=page>Comment ça marche</a><a href="/versions/">Versions</a><a href="/#parents">Parents</a></nav>
+<a class="btn court" href="/#telecharger">Télécharger</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="liens"><span class="hors-ecran">Menu</span><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 7.5h16M3 14.5h16"/></svg></button>
+</div></header>
+<main id="contenu">
+
+<section class="titre-page"><div class="cadre"><h1>De la note à ta moyenne, étape par étape.</h1><p class="chapo">MoyenneLive n’a pas de serveur. Tout se passe entre ton téléphone et ÉcoleDirecte, et voici exactement quoi.</p></div></section>
+<div class="cadre"><ol class="procede">
+<li><div class="corps"><h2>Tu te connectes</h2><p>Avec ton identifiant et ton mot de passe ÉcoleDirecte, élève ou parent. Si ÉcoleDirecte pose une question de vérification, tu y réponds dans l’app.</p><p>Tes identifiants sont enregistrés <b>sur ton téléphone uniquement</b>, dans le stockage sécurisé du système : le trousseau sur iPhone, Keystore sur Android.</p></div></li>
+<li><div class="corps"><h2>L’app récupère tes notes</h2><p>À chaque ouverture, et quand tu tires l’écran vers le bas, elle demande à ÉcoleDirecte les dernières données : notes, coefficients, devoirs, emploi du temps, absences et messages.</p>
+<div class="schema" style="margin-top:10px"><div class="duo"><div class="lieu"><b>Ton téléphone</b><span>Identifiants dans le stockage sécurisé. Notes, devoirs et cours dans la mémoire de l’app.</span></div><div class="fil"></div><div class="lieu"><b>ÉcoleDirecte</b><span>api.ecoledirecte.com, et son serveur de photos pour ta photo de profil.</span></div></div><div class="vide"><b>Aucun autre serveur.</b> Ni celui de l’éditeur, ni publicité, ni mesure d’audience.</div></div></div></li>
+<li><div class="corps"><h2>Elle calcule chaque matière</h2><p>Chaque note est ramenée sur 20, puis multipliée par son coefficient. Voici les maths de Camille, l’élève du mode démo.</p>
+<div class="calcul" tabindex="0" role="region" aria-label="Calcul de la moyenne de mathématiques"><table><caption>Mathématiques</caption><thead><tr><th scope="col">Évaluation</th><th scope="col">Note</th><th scope="col">Sur 20</th><th scope="col">Coef</th><th scope="col">Points</th></tr></thead><tbody><tr><th scope="row">Interrogation, second degré</th><td>16,5/20</td><td>16,50</td><td>1</td><td>16,50</td></tr><tr><th scope="row">Devoir surveillé n°1</th><td>13/20</td><td>13,00</td><td>2</td><td>26,00</td></tr><tr><th scope="row">Exercices dérivation</th><td>9/10</td><td>18,00</td><td>0,5</td><td>9,00</td></tr><tr><th scope="row">Devoir surveillé n°2</th><td>15,5/20</td><td>15,50</td><td>2</td><td>31,00</td></tr></tbody><tfoot><tr><th scope="row">82,50 points ÷ 5,5</th><td></td><td></td><td></td><td style="color:#3DB87C">15,00</td></tr></tfoot></table></div>
+<ul class="pas"><li><b>Écrit et oral</b>Si la matière a des sous-matières, chacune a sa moyenne et son coefficient.</li><li><b>Absent, dispensé, non évalué</b>Ces évaluations ne comptent pas.</li><li><b>Notes non significatives</b>Elles s’affichent, sans entrer dans la moyenne.</li><li><b>Examens blancs</b>Ils comptent dans la période à laquelle ils appartiennent.</li></ul></div></li>
+<li><div class="corps"><h2>Puis la moyenne générale</h2><p>Chaque moyenne de matière est multipliée par le coefficient de la matière. <b>L’arrondi n’arrive qu’à la toute fin</b>, pour ne pas perdre un centième en route.</p>
+<div class="calcul" tabindex="0" role="region" aria-label="Calcul de la moyenne générale"><table><caption>Moyenne générale de Camille, 1er trimestre</caption><thead><tr><th scope="col">Matière</th><th scope="col">Moyenne</th><th scope="col">Coef</th><th scope="col">Points</th></tr></thead><tbody><tr><th scope="row">Mathématiques</th><td class="a" style="--c:#3DB87C">15,00</td><td>4</td><td>60,00</td></tr><tr><th scope="row">Français</th><td class="a" style="--c:#FFC53D">12,50</td><td>4</td><td>50,00</td></tr><tr><th scope="row">Physique-Chimie</th><td class="a" style="--c:#FF8B45">10,33</td><td>3</td><td>31,00</td></tr><tr><th scope="row">Histoire-Géographie</th><td class="a" style="--c:#FF8B45">10,50</td><td>3</td><td>31,50</td></tr><tr><th scope="row">Anglais LV1</th><td class="a" style="--c:#3DB87C">16,25</td><td>2</td><td>32,50</td></tr><tr><th scope="row">Espagnol LV2</th><td class="a" style="--c:#FF8B45">11,75</td><td>2</td><td>23,50</td></tr><tr><th scope="row">SVT</th><td class="a" style="--c:#F0686C">9,50</td><td>2</td><td>19,00</td></tr><tr><th scope="row">Enseignement scientifique</th><td class="a" style="--c:#FFC53D">13,00</td><td>2</td><td>26,00</td></tr><tr><th scope="row">EPS</th><td class="a" style="--c:#3DB87C">16,00</td><td>1</td><td>16,00</td></tr></tbody><tfoot><tr><th scope="row">289,50 points ÷ 23</th><td></td><td></td><td style="color:#FFC53D">12,59</td></tr></tfoot></table></div>
+<p><a class="suite" href="/#simulateur">Ajoute une note et regarde ce qui change</a></p></div></li>
+<li><div class="corps"><h2>Tout reste sur ton téléphone</h2><p>Tes dernières données sont gardées dans l’app. Dans le métro ou sans forfait, tu retrouves tes notes, tes devoirs et ton emploi du temps tels qu’ils étaient à la dernière actualisation.</p></div></li>
+<li><div class="corps"><h2>Et tout s’efface quand tu pars</h2><p>Te déconnecter supprime tes identifiants et toutes tes données scolaires du téléphone. Désinstaller l’app aussi. Comme rien n’est stocké ailleurs, il n’y a rien d’autre à effacer.</p><p><a class="suite" href="https://moyennelive.decraemer.org/confidentialite.html">Lire la politique de confidentialité</a></p></div></li>
+</ol></div>
+<section class="bloc papier"><div class="cadre avant-apres"><div><h2>Pourquoi ce n’est pas toujours le chiffre du bulletin</h2></div><div class="suite-bloc"><p class="chapo">Ton établissement peut arrondir à sa façon, écarter une note ou ajuster une moyenne en conseil de classe. ÉcoleDirecte peut aussi afficher une moyenne pas encore recalculée.</p><p class="chapo"><strong>MoyenneLive te donne une moyenne indicative. Celle du bulletin fait foi.</strong></p></div></div></section>
+
+</main>
+<footer class="pied"><div class="cadre">
+<div class="haut">
+<a class="marque" href="/"><img src="/assets/img/icone-180.png" width="32" height="32" alt="">MoyenneLive</a>
+<nav aria-label="Liens utiles"><a href="/fonctions/">Fonctions</a><a href="/fonctionnement/">Comment ça marche</a><a href="/versions/">Versions</a><a href="https://moyennelive.decraemer.org/support.html">Aide</a><a href="https://moyennelive.decraemer.org/confidentialite.html">Confidentialité</a><a href="mailto:contact@decraemer.org">contact@decraemer.org</a></nav>
+</div>
+<div class="mentions">
+<p>MoyenneLive est une application indépendante, ni affiliée ni approuvée par ÉcoleDirecte ou son éditeur. ÉcoleDirecte est une marque de son propriétaire. Les moyennes sont indicatives : celles du bulletin font foi. Les données affichées dépendent de ce que l’établissement rend accessible.</p>
+<p>Les captures d’écran viennent du mode démo : élèves, parents, professeurs et notes sont fictifs. Ce site ne dépose aucun cookie et ne mesure pas son audience. Apple, le logo Apple et App Store sont des marques d’Apple Inc. Android est une marque de Google LLC.</p>
+<p>© 2026 DECRAEMER’Soft (Louis DECRAEMER)</p>
+</div>
+</div></footer>
+</body>
+</html>
